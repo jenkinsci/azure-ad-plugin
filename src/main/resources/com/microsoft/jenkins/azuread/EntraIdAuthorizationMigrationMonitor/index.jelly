@@ -1,7 +1,7 @@
 <?jelly escape-by-default='true'?>
 <j:jelly xmlns:j="jelly:core" xmlns:st="jelly:stapler" xmlns:l="/lib/layout" xmlns:f="/lib/form">
   <l:layout title="${it.displayName}" permission="${app.ADMINISTER}" type="one-column">
-    <l:main-panel>
+    <l:main-panel width="narrow">
       <l:app-bar title="${it.displayName}"/>
       <j:set var="result" value="${it.lastResult}"/>
       <j:choose>
