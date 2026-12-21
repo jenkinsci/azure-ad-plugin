@@ -37,7 +37,7 @@
         <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
 
         <!-- https://www.jenkins.io/doc/developer/plugin-development/choosing-jenkins-baseline/ -->
-        <jenkins.baseline>2.555</jenkins.baseline>
+        <jenkins.baseline>2.568</jenkins.baseline>
         <jenkins.version>${jenkins.baseline}.3</jenkins.version>
         <node.version>22.20.0</node.version>
         <npm.version>10.9.3</npm.version>
@@ -254,9 +254,14 @@
             <dependency>
                 <groupId>io.jenkins.tools.bom</groupId>
                 <artifactId>bom-${jenkins.baseline}.x</artifactId>
-                <version>7237.v5071b_f4589f1</version>
+                <version>7583.vcc321db_c34c1</version>
                 <scope>import</scope>
                 <type>pom</type>
+            </dependency>
+            <dependency>
+                <groupId>org.jenkins-ci.plugins</groupId>
+                <artifactId>matrix-auth</artifactId>
+                <version>3.3.1</version>
             </dependency>
         </dependencies>
     </dependencyManagement>

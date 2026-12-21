@@ -1,0 +1,10 @@
+<?jelly escape-by-default='true'?>
+<j:jelly xmlns:j="jelly:core" xmlns:l="/lib/layout">
+  <j:set var="controls">
+    <a href="${rootURL}/manage/${it.url}/" class="jenkins-button jenkins-button--primary">${%Review migration}</a>
+  </j:set>
+  <l:adminMonitor controls="${controls}" dismissable="false">
+    <h4 class="jenkins-!-margin-bottom-1">${%title}</h4>
+    <p>${%blurb}</p>
+  </l:adminMonitor>
+</j:jelly>
